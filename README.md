@@ -1,8 +1,13 @@
+# Hi, I'm Hannah 👋
 
-# 👋 Hi, I'm Hannah
+Currently working on Safety at OpenAI.
 
-🎯 ** Product Manager **
+Previously:
+- AI infrastructure @ Fluidstack (founding PM)
+- Azure infrastructure & custom silicon @ Microsoft
+- Mechanical Engineering @ University of Maryland
 
-I’m a product manager with roots in Mechanical Engineering and hardware systems, currently focused on driving scalable, reliable cloud infrastructure and emerging AI products. 
+Interested in AI safety, human-computer interaction, and building
+technology that makes people's lives better.
 
-
+📍 San Francisco
